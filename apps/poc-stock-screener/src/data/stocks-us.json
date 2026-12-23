@@ -50924,14 +50924,14 @@
     "subMarket": "sp500",
     "sector": "Industrials",
     "isETF": false,
-    "price": 440.11,
+    "price": 432.31,
     "marketCap": "1810억$",
     "pe": 27.9,
     "forwardPe": 29.8,
     "roe": 28.5,
     "operatingMargin": 25,
     "dividendYield": 3.04,
-    "return3M": -13.7,
+    "return3M": -15.2,
     "return1Y": 56.3,
     "consensusGrowth": 27.7,
     "debtRatio": 16.9,
@@ -50939,7 +50939,6 @@
     "reasoning": "Hubbell Incorporated (미국 S&P 500 Industrials 섹터 핵심 종목)",
     "daily": {
       "dates": [
-        "2026-09-28",
         "2026-09-29",
         "2026-09-30",
         "2026-10-01",
@@ -50998,10 +50997,10 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22"
       ],
       "closes": [
-        465.72,
         459.09,
         453.6,
         466.98,
@@ -51060,10 +51059,10 @@
         420.43,
         428.01,
         435.4,
-        440.11
+        440.11,
+        432.31
       ],
       "volumes": [
-        429506,
         497798,
         481470,
         536706,
@@ -51122,20 +51121,21 @@
         485334,
         497927,
         659798,
-        320065
+        320881,
+        369570
       ]
     },
     "trendAnalysis": {
-      "currentPrice": 440.11,
-      "ma5": 427.17,
-      "ma20": 433.72,
-      "ma60": 444.56,
-      "ma120": 460.31,
+      "currentPrice": 432.31,
+      "ma5": 431.25,
+      "ma20": 433.59,
+      "ma60": 444,
+      "ma120": 459.85,
       "isBullishAlignment": false,
       "isShortTermBullish": false,
-      "trendStatus": "혼조/횡보 (Neutral)",
-      "disparity20": 1.5,
-      "return3M": -13.7
+      "trendStatus": "역배열 하락세 (Bearish ⚠️)",
+      "disparity20": -0.3,
+      "return3M": -15.2
     }
   },
   {
